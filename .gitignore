@@ -1,3 +1,9 @@
 .idea
 parking-lot.md
 site
+
+# opentofu
+opentofu/.terraform
+opentofu/*.auto.tfvars
+*.tfstate
+*.tfstate.*
