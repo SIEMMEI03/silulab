@@ -1,0 +1,9 @@
+[project]
+site_name = "silulab"
+repo_url = "https://github.com/SIEMMEI03/silulab"
+
+[project.markdown_extensions]
+pymdownx.snippets.base_path = ["docs", "README.md"]
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
