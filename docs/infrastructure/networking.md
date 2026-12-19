@@ -16,10 +16,10 @@
 
 ### Static IPs
 
-| IP-Address    | Hostname                                    | Device |
-|---------------|---------------------------------------------|--------|
-| 192.168.0.200 | [PVE01](/infrastructure/inventory/#PVE01)   | pve01  |
-| 192.168.0.210 | [Control Plane TBD]                         | pve01  |
-| 192.168.0.215 | [Worker Node 1 TBD]                         | pve01  |
-| 192.168.0.216 | [Worker Node 2 TBD]                         | pve01  |
-| 192.168.0.254 | [winbox](/infrastructure/inventory/#winbox) | winbox |
+| IP-Address    | Hostname                      | Device |
+|---------------|-------------------------------|--------|
+| 192.168.0.200 | [PVE01](inventory.md#pve01)   | pve01  |
+| 192.168.0.210 | [Control Plane TBD]           | pve01  |
+| 192.168.0.215 | [Worker Node 1 TBD]           | pve01  |
+| 192.168.0.216 | [Worker Node 2 TBD]           | pve01  |
+| 192.168.0.254 | [winbox](inventory.md#winbox) | winbox |
